@@ -101,7 +101,7 @@
         @yield('breadcrumbs')
         @yield('content')
         <section id="map">
-            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6ef77792a75f8077da6ed34f4f797a6758128ea9f86389e25c1821abc186f4b1&amp;width=100%25&amp;height=410&amp;lang=ru_RU&amp;scroll=false"></script>
+            <img src="{{asset('storage/images/home/map2.jpg')}}" alt="схема проезда">
         </section>
     </div>
     <footer class="d-flex flex-column">

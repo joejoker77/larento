@@ -739,6 +739,13 @@ section#catalog {
     }
 }
 
+section#map {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .catalog-start {
     padding: 0;
     gap: toRem(20px);

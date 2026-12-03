@@ -509,7 +509,7 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-CPpv6K81.js",
+    "file": "assets/app-DICqqm1A.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -526,7 +526,7 @@
     "isEntry": true
   },
   "resources/scss/app.scss": {
-    "file": "assets/app-ulRRfY5t.css",
+    "file": "assets/app-CJxktxYt.css",
     "src": "resources/scss/app.scss",
     "isEntry": true
   },
@@ -534,10 +534,6 @@
     "file": "assets/fonts-Cz1LeMN_.css",
     "src": "resources/scss/fonts.scss",
     "isEntry": true
-  },
-  "storage/app/public/images/home/Vector9.png": {
-    "file": "assets/Vector9-Ck5VxlvQ.png",
-    "src": "storage/app/public/images/home/Vector9.png"
   },
   "storage/app/public/images/inner pages/comment-bg.webp": {
     "file": "assets/comment-bg-ScnZzDBG.webp",
